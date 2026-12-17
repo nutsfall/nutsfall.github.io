@@ -1,6 +1,6 @@
 # nutsfall.github.io
 
-GitHub Pages で nutsfall.me としてホストされている個人サイト。
+GitHub Pages で kuriaki.me としてホストされている個人サイト。
 
 ## 構成
 
